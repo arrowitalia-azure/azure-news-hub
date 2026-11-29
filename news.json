@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-28T23:43+01:00",
+ "updated": "2026-11-29T15:01+01:00",
  "items": [
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Azure Architecture Blog",
+   "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
+   "date": "2026-11-28",
+   "author": "Jiri Binko",
+   "team": null,
+   "en": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
+   "it": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
+   "sumEn": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo.",
+   "sum": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo.",
+   "cat": "AI",
+   "service": "Microsoft Entra",
+   "status": null,
+   "translated": false,
+   "read": 16,
+   "readEst": true
+  },
   {
    "src": "Microsoft Community Hub",
    "blog": "Azure High Performance Computing (HPC) Blog",
@@ -2650,22 +2668,6 @@
    "translated": false,
    "read": 3,
    "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Governance and Management Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/simplify-server-management-at-scale-with-the-new-essential/ba-p/4573934",
-   "date": "2026-11-17",
-   "author": "Meagan McCrory",
-   "team": null,
-   "en": "Simplify server management at scale with the new Essential Machine Management dashboard",
-   "it": "Simplify server management at scale with the new Essential Machine Management dashboard",
-   "sumEn": "We are excited to announce the new Essential Machine Management dashboard, a single place to discover issues such as extension failures and policy compliance, track coverage of management services across your Azure subscriptions, and simplify operations across your infrastructure.",
-   "sum": "We are excited to announce the new Essential Machine Management dashboard, a single place to discover issues such as extension failures and policy compliance, track coverage of management services across your Azure subscriptions, and simplify operations across your infrastructure.",
-   "cat": "Infrastructure",
-   "service": "Azure Virtual Machines",
-   "status": null,
-   "translated": false
   }
  ]
 }
