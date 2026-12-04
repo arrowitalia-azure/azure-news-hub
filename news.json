@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T14:12+01:00",
+ "updated": "2026-12-04T10:07+01:00",
  "items": [
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Azure Observability Blog",
+   "url": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
+   "date": "2026-12-04",
+   "author": "shayoni_seth",
+   "team": null,
+   "en": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
+   "it": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
+   "sumEn": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK.",
+   "sum": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK.",
+   "cat": "Infrastructure",
+   "service": "Azure Monitor",
+   "status": null,
+   "translated": false,
+   "read": 6,
+   "readEst": true
+  },
   {
    "src": "Microsoft Community Hub",
    "blog": "Azure Observability Blog",
@@ -18,6 +36,38 @@
    "translated": false,
    "read": 7,
    "readEst": true
+  },
+  {
+   "src": "Azure Updates",
+   "blog": "Azure service updates",
+   "url": "https://azure.microsoft.com/updates?id=582734",
+   "date": "2026-12-03",
+   "author": null,
+   "team": "Azure Updates",
+   "en": "Configure server information exposure in Azure Application Gateway",
+   "it": "Configure server information exposure in Azure Application Gateway",
+   "sumEn": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+   "sum": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+   "cat": "Networking",
+   "service": "Azure Application Gateway",
+   "status": "GA",
+   "translated": false
+  },
+  {
+   "src": "Azure Updates",
+   "blog": "Azure service updates",
+   "url": "https://azure.microsoft.com/updates?id=582683",
+   "date": "2026-12-03",
+   "author": null,
+   "team": "Azure Updates",
+   "en": "Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+   "it": "Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+   "sumEn": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+   "sum": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+   "cat": "Data",
+   "service": "Azure Monitor",
+   "status": "Preview",
+   "translated": false
   },
   {
    "src": "Microsoft Community Hub",
@@ -143,6 +193,24 @@
    "status": null,
    "translated": false,
    "read": 6,
+   "readEst": true
+  },
+  {
+   "src": "Microsoft Azure Blog",
+   "blog": "Microsoft Azure Blog",
+   "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+   "date": "2026-12-02",
+   "author": "Douglas Phillips",
+   "team": null,
+   "en": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+   "it": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+   "sumEn": "Across industries, customers are rethinking where and how they run AI as it becomes part of their most essential operations.",
+   "sum": "Across industries, customers are rethinking where and how they run AI as it becomes part of their most essential operations.",
+   "cat": "Security",
+   "service": "Microsoft Fabric",
+   "status": null,
+   "translated": false,
+   "read": 8,
    "readEst": true
   },
   {
@@ -587,24 +655,6 @@
    "cat": "AI",
    "service": "Microsoft Foundry",
    "status": "Preview",
-   "translated": false,
-   "read": 6,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Observability Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
-   "date": "2026-11-30",
-   "author": "shayoni_seth",
-   "team": null,
-   "en": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
-   "it": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
-   "sumEn": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK.",
-   "sum": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK.",
-   "cat": "Infrastructure",
-   "service": "Azure Monitor",
-   "status": null,
    "translated": false,
    "read": 6,
    "readEst": true
@@ -1179,38 +1229,6 @@
    "cat": "AI",
    "service": "Microsoft Foundry",
    "status": "GA",
-   "translated": false
-  },
-  {
-   "src": "Azure Updates",
-   "blog": "Azure service updates",
-   "url": "https://azure.microsoft.com/updates?id=581318",
-   "date": "2026-11-24",
-   "author": null,
-   "team": "Azure Updates",
-   "en": "Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
-   "it": "Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
-   "sumEn": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with",
-   "sum": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with",
-   "cat": "AI",
-   "service": "Microsoft Foundry",
-   "status": "Preview",
-   "translated": false
-  },
-  {
-   "src": "Azure Updates",
-   "blog": "Azure service updates",
-   "url": "https://azure.microsoft.com/updates?id=581323",
-   "date": "2026-11-24",
-   "author": null,
-   "team": "Azure Updates",
-   "en": "Cost controls for model and agent spending in Microsoft Foundry",
-   "it": "Cost controls for model and agent spending in Microsoft Foundry",
-   "sumEn": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to",
-   "sum": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to",
-   "cat": "AI",
-   "service": "Microsoft Foundry",
-   "status": "Preview",
    "translated": false
   },
   {
@@ -2651,24 +2669,6 @@
    "status": "Preview",
    "translated": false,
    "read": 2,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Arc Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-arc-blog/build-intelligent-physical-systems-with-azure-local-preview-on/ba-p/4574150",
-   "date": "2026-11-17",
-   "author": "Cosmos_Darwin",
-   "team": null,
-   "en": "Build intelligent physical systems with Azure Local (preview) on NVIDIA Jetson",
-   "it": "Build intelligent physical systems with Azure Local (preview) on NVIDIA Jetson",
-   "sumEn": "In factories, warehouses, retail stores, and field sites, a new generation of systems can perceive what's in front of them, reason about it, and act: a robot arm that adapts to each part it handles, a camera that catches a defect before it ships, a sensor that hears a failing bearing before it breaks.",
-   "sum": "In factories, warehouses, retail stores, and field sites, a new generation of systems can perceive what's in front of them, reason about it, and act: a robot arm that adapts to each part it handles, a camera that catches a defect before it ships, a sensor that hears a failing bearing before it breaks.",
-   "cat": "Infrastructure",
-   "service": "Azure Local",
-   "status": "Preview",
-   "translated": false,
-   "read": 6,
    "readEst": true
   }
  ]
