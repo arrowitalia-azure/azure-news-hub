@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:49+01:00",
+ "updated": "2026-12-12T21:31+01:00",
  "items": [
   {
    "src": "Microsoft Community Hub",
@@ -17,6 +17,60 @@
    "status": null,
    "translated": false,
    "read": 16,
+   "readEst": true
+  },
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Azure Architecture Blog",
+   "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372",
+   "date": "2026-12-11",
+   "author": "Shweta_Rohilla",
+   "team": null,
+   "en": "Design an Adaptable Multi-Region Azure Platform",
+   "it": "Design an Adaptable Multi-Region Azure Platform",
+   "sumEn": "Many organizations build their Azure landing zones around a small, fixed set of regions: typically a primary region and a disaster recovery (DR) region, mirroring traditional datacenter and colocation design.",
+   "sum": "Many organizations build their Azure landing zones around a small, fixed set of regions: typically a primary region and a disaster recovery (DR) region, mirroring traditional datacenter and colocation design.",
+   "cat": "Infrastructure",
+   "service": "ExpressRoute",
+   "status": null,
+   "translated": false,
+   "read": 17,
+   "readEst": true
+  },
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Azure Architecture Blog",
+   "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+   "date": "2026-12-11",
+   "author": "Yagneswari",
+   "team": null,
+   "en": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+   "it": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+   "sumEn": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework , I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial case for adoption.",
+   "sum": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework , I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial case for adoption.",
+   "cat": "AI",
+   "service": "Microsoft Learn",
+   "status": null,
+   "translated": false,
+   "read": 13,
+   "readEst": true
+  },
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Azure Compute Blog",
+   "url": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
+   "date": "2026-12-11",
+   "author": "LavanyaK",
+   "team": null,
+   "en": "Announcing Public Preview of VM adaptive placement",
+   "it": "Announcing Public Preview of VM adaptive placement",
+   "sumEn": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available.",
+   "sum": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available.",
+   "cat": "Infrastructure",
+   "service": "Azure PowerShell",
+   "status": "Preview",
+   "translated": false,
+   "read": 6,
    "readEst": true
   },
   {
@@ -161,24 +215,6 @@
    "status": null,
    "translated": false,
    "read": 17,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Azure Blog",
-   "blog": "Microsoft Azure Blog",
-   "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-   "date": "2026-12-09",
-   "author": "Maneesh Sah",
-   "team": null,
-   "en": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-   "it": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-   "sumEn": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next. For years, Azure Storage has been the file system of Azure, the world’s computer.",
-   "sum": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next. For years, Azure Storage has been the file system of Azure, the world’s computer.",
-   "cat": "AI",
-   "service": "Azure Storage",
-   "status": null,
-   "translated": false,
-   "read": 10,
    "readEst": true
   },
   {
@@ -337,24 +373,6 @@
    "status": null,
    "translated": false,
    "read": 5,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Architecture Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
-   "date": "2026-12-08",
-   "author": "Yagneswari",
-   "team": null,
-   "en": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
-   "it": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
-   "sumEn": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback , I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial case for adoption.",
-   "sum": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback , I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial case for adoption.",
-   "cat": "AI",
-   "service": "Microsoft Learn",
-   "status": null,
-   "translated": false,
-   "read": 13,
    "readEst": true
   },
   {
@@ -1929,24 +1947,6 @@
    "status": null,
    "translated": false,
    "read": 5,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Architecture Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/evidence-before-autonomy-designing-multi-agent-battery-passports/ba-p/4575061",
-   "date": "2026-11-23",
-   "author": "Dominik Zemp",
-   "team": null,
-   "en": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
-   "it": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
-   "sumEn": "Author: Dominik Zemp, Microsoft Switzerland, Enterprise Cloud Solution Architect About this article. This article is written from the author's perspective as an Enterprise Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own.",
-   "sum": "Author: Dominik Zemp, Microsoft Switzerland, Enterprise Cloud Solution Architect About this article. This article is written from the author's perspective as an Enterprise Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own.",
-   "cat": "AI",
-   "service": "Microsoft Learn",
-   "status": null,
-   "translated": false,
-   "read": 44,
    "readEst": true
   },
   {
