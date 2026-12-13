@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:31+01:00",
+ "updated": "2026-12-13T20:48+01:00",
  "items": [
   {
    "src": "Microsoft Community Hub",
@@ -215,6 +215,24 @@
    "status": null,
    "translated": false,
    "read": 17,
+   "readEst": true
+  },
+  {
+   "src": "Microsoft Azure Blog",
+   "blog": "Microsoft Azure Blog",
+   "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+   "date": "2026-12-09",
+   "author": "Maneesh Sah",
+   "team": null,
+   "en": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+   "it": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+   "sumEn": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next. For years, Azure Storage has been the file system of Azure, the world’s computer.",
+   "sum": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next. For years, Azure Storage has been the file system of Azure, the world’s computer.",
+   "cat": "AI",
+   "service": "Azure Storage",
+   "status": null,
+   "translated": false,
+   "read": 10,
    "readEst": true
   },
   {
@@ -2649,24 +2667,6 @@
    "status": null,
    "translated": false,
    "read": 8,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Infrastructure Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/sovereignty-at-microsoft-ignite/ba-p/4573780",
-   "date": "2026-11-17",
-   "author": "pangn",
-   "team": null,
-   "en": "Sovereignty at Microsoft Ignite",
-   "it": "Sovereignty at Microsoft Ignite",
-   "sumEn": "Planning for sovereignty means making choices about specific workloads, controls, and operating environments. At Microsoft Ignite, use the sessions, demos, and conversations below to find the guidance that fits your priorities and leave with practical next steps for your team.",
-   "sum": "Planning for sovereignty means making choices about specific workloads, controls, and operating environments. At Microsoft Ignite, use the sessions, demos, and conversations below to find the guidance that fits your priorities and leave with practical next steps for your team.",
-   "cat": "Security",
-   "service": "Azure Local",
-   "status": null,
-   "translated": false,
-   "read": 6,
    "readEst": true
   }
  ]
