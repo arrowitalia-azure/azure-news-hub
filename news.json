@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-13T20:48+01:00",
+ "updated": "2026-12-14T23:11+01:00",
  "items": [
+  {
+   "src": "Azure Updates",
+   "blog": "Azure service updates",
+   "url": "https://azure.microsoft.com/updates?id=580100",
+   "date": "2026-12-14",
+   "author": null,
+   "team": "Azure Updates",
+   "en": "Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+   "it": "Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+   "sumEn": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+   "sum": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+   "cat": "Data",
+   "service": "Azure Database for PostgreSQL",
+   "status": "GA",
+   "translated": false
+  },
   {
    "src": "Microsoft Community Hub",
    "blog": "Apps on Azure Blog",
@@ -1626,22 +1642,6 @@
    "translated": false,
    "read": 3,
    "readEst": true
-  },
-  {
-   "src": "Azure Updates",
-   "blog": "Azure service updates",
-   "url": "https://azure.microsoft.com/updates?id=582326",
-   "date": "2026-11-26",
-   "author": null,
-   "team": "Azure Updates",
-   "en": "ECMP Nexthop",
-   "it": "ECMP Nexthop",
-   "sumEn": "Equal-Cost Multi-Path (ECMP) routing for Azure Virtual Network is now available in public preview, enabling customers to distribute traffic across multiple network appliances using a single user-defined route (UDR).",
-   "sum": "Equal-Cost Multi-Path (ECMP) routing for Azure Virtual Network is now available in public preview, enabling customers to distribute traffic across multiple network appliances using a single user-defined route (UDR).",
-   "cat": "Networking",
-   "service": "Azure Virtual Network",
-   "status": "Preview",
-   "translated": false
   },
   {
    "src": "Microsoft Community Hub",
