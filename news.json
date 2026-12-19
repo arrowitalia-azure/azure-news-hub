@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T16:44+01:00",
+ "updated": "2026-12-19T21:08+01:00",
  "items": [
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Apps on Azure Blog",
+   "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops/ba-p/4583731",
+   "date": "2026-12-19",
+   "author": "puneetguptams",
+   "team": null,
+   "en": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
+   "it": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
+   "sumEn": "Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for you and keeps it fresh every day.",
+   "sum": "Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for you and keeps it fresh every day.",
+   "cat": "AI",
+   "service": "Azure SRE Agent",
+   "status": null,
+   "translated": false,
+   "read": 9,
+   "readEst": true
+  },
   {
    "src": "Microsoft Community Hub",
    "blog": "Apps on Azure Blog",
@@ -2343,24 +2361,6 @@
    "status": null,
    "translated": false,
    "read": 28,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Apps on Azure Blog",
-   "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-sre-agent-in-azure-managed-grafana-the/ba-p/4575039",
-   "date": "2026-11-20",
-   "author": "Wuyi_Weng",
-   "team": null,
-   "en": "Introducing Azure SRE Agent in Azure Managed Grafana: The Dashboard as Command Center",
-   "it": "Introducing Azure SRE Agent in Azure Managed Grafana: The Dashboard as Command Center",
-   "sumEn": "We're introducing the Azure SRE Agent integration in Azure Managed Grafana , now in preview. Pair an Azure SRE Agent with your Grafana workspace, and an agent icon appears in the toolbar of your dashboards.",
-   "sum": "We're introducing the Azure SRE Agent integration in Azure Managed Grafana , now in preview. Pair an Azure SRE Agent with your Grafana workspace, and an agent icon appears in the toolbar of your dashboards.",
-   "cat": "AI",
-   "service": "Azure SRE Agent",
-   "status": "Preview",
-   "translated": false,
-   "read": 10,
    "readEst": true
   },
   {
