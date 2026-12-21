@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-21T13:47+01:00",
+ "updated": "2026-12-22T00:29+01:00",
  "items": [
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Azure Integration Services Blog",
+   "url": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/as2-messages-using-a-premium-integration-account-and-private/ba-p/4583742",
+   "date": "2026-12-21",
+   "author": "praveensri",
+   "team": null,
+   "en": "AS2 messages using a Premium integration account and private access to KeyVault",
+   "it": "AS2 messages using a Premium integration account and private access to KeyVault",
+   "sumEn": "Why this matters B2B teams that exchange AS2 messages usually want two things: Messages signed with a private certificate whose private key never leaves Azure Key Vault . A locked-down network : Key Vault with public access disabled, and workflows that reach their B2B artifacts over a private network .",
+   "sum": "Why this matters B2B teams that exchange AS2 messages usually want two things: Messages signed with a private certificate whose private key never leaves Azure Key Vault . A locked-down network : Key Vault with public access disabled, and workflows that reach their B2B artifacts over a private network .",
+   "cat": "Apps",
+   "service": "Azure Key Vault",
+   "status": null,
+   "translated": false,
+   "read": 11,
+   "readEst": true
+  },
+  {
+   "src": "Azure Updates",
+   "blog": "Azure service updates",
+   "url": "https://azure.microsoft.com/updates?id=583697",
+   "date": "2026-12-21",
+   "author": null,
+   "team": "Azure Updates",
+   "en": "Vector data type support in mssql-python",
+   "it": "Vector data type support in mssql-python",
+   "sumEn": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
+   "sum": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
+   "cat": "Data",
+   "service": "Azure SQL Database",
+   "status": "GA",
+   "translated": false
+  },
+  {
+   "src": "Azure Updates",
+   "blog": "Azure service updates",
+   "url": "https://azure.microsoft.com/updates?id=583702",
+   "date": "2026-12-21",
+   "author": null,
+   "team": "Azure Updates",
+   "en": "Vector data type support in tedious for Node.js",
+   "it": "Vector data type support in tedious for Node.js",
+   "sumEn": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
+   "sum": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
+   "cat": "Data",
+   "service": "Azure SQL Database",
+   "status": "GA",
+   "translated": false
+  },
   {
    "src": "Microsoft Community Hub",
    "blog": "Apps on Azure Blog",
@@ -1504,22 +1554,6 @@
    "readEst": true
   },
   {
-   "src": "Azure Updates",
-   "blog": "Azure service updates",
-   "url": "https://azure.microsoft.com/updates?id=582395",
-   "date": "2026-12-02",
-   "author": null,
-   "team": "Azure Updates",
-   "en": "Shared capacity in Azure Virtual Network routing appliance",
-   "it": "Shared capacity in Azure Virtual Network routing appliance",
-   "sumEn": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region.",
-   "sum": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region.",
-   "cat": "Networking",
-   "service": "Azure Virtual Network",
-   "status": "Preview",
-   "translated": false
-  },
-  {
    "src": "Microsoft Community Hub",
    "blog": "Azure Networking Blog",
    "url": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
@@ -1590,22 +1624,6 @@
    "translated": false,
    "read": 7,
    "readEst": true
-  },
-  {
-   "src": "Azure Updates",
-   "blog": "Azure service updates",
-   "url": "https://azure.microsoft.com/updates?id=582081",
-   "date": "2026-12-01",
-   "author": null,
-   "team": "Azure Updates",
-   "en": "Azure Database for MySQL Flexible Server in India South Central",
-   "it": "Azure Database for MySQL Flexible Server in India South Central",
-   "sumEn": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
-   "sum": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
-   "cat": "Security",
-   "service": "Azure Database for MySQL",
-   "status": "GA",
-   "translated": false
   },
   {
    "src": "Microsoft Community Hub",
@@ -2649,24 +2667,6 @@
    "status": null,
    "translated": false,
    "read": 8,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Infrastructure Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/advancing-agentic-operations-on-azure-at-ignite-2026/ba-p/4573831",
-   "date": "2026-11-18",
-   "author": "Brendan Burns",
-   "team": null,
-   "en": "Advancing agentic operations on Azure at Ignite 2026",
-   "it": "Advancing agentic operations on Azure at Ignite 2026",
-   "sumEn": "AI is fundamentally changing what IT teams operate in the cloud and how they operate it. As organizations put more AI agents to work, IT teams face two challenges.",
-   "sum": "AI is fundamentally changing what IT teams operate in the cloud and how they operate it. As organizations put more AI agents to work, IT teams face two challenges.",
-   "cat": "AI",
-   "service": "Azure SRE Agent",
-   "status": null,
-   "translated": false,
-   "read": 9,
    "readEst": true
   }
  ]
