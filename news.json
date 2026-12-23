@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:50+01:00",
+ "updated": "2026-12-23T13:05+01:00",
  "items": [
   {
    "src": "Microsoft Community Hub",
@@ -17,24 +17,6 @@
    "status": null,
    "translated": false,
    "read": 8,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure SQL Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-sql-blog/action-required-prepare-database-mail-for-upcoming-exchange/ba-p/4583670",
-   "date": "2026-12-22",
-   "author": "Mladen_Andzic",
-   "team": null,
-   "en": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes",
-   "it": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes",
-   "sumEn": "If you use Database Mail in SQL Server or Azure SQL Managed Instance to send email through Exchange Online, an upcoming change to Exchange Online authentication may break your email delivery unless you act before it reaches your tenant.",
-   "sum": "If you use Database Mail in SQL Server or Azure SQL Managed Instance to send email through Exchange Online, an upcoming change to Exchange Online authentication may break your email delivery unless you act before it reaches your tenant.",
-   "cat": "Data",
-   "service": "SQL Server",
-   "status": null,
-   "translated": false,
-   "read": 2,
    "readEst": true
   },
   {
@@ -128,6 +110,24 @@
    "readEst": true
   },
   {
+   "src": "Microsoft Azure Blog",
+   "blog": "Microsoft Azure Blog",
+   "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "date": "2026-12-21",
+   "author": "Naomi Moneypenny",
+   "team": null,
+   "en": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+   "it": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+   "sumEn": "Today, OpenAI’s GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. GPT-Ada is a bigger model built for a harder class of problems: the ones where the usual approaches have stalled, the variables are tangled, and the answer takes sustained, independent work.",
+   "sum": "Today, OpenAI’s GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. GPT-Ada is a bigger model built for a harder class of problems: the ones where the usual approaches have stalled, the variables are tangled, and the answer takes sustained, independent work.",
+   "cat": "AI",
+   "service": "Microsoft Foundry",
+   "status": "Preview",
+   "translated": false,
+   "read": 6,
+   "readEst": true
+  },
+  {
    "src": "Azure Updates",
    "blog": "Azure service updates",
    "url": "https://azure.microsoft.com/updates?id=583697",
@@ -211,6 +211,24 @@
    "status": "Preview",
    "translated": false,
    "read": 7,
+   "readEst": true
+  },
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Azure SQL Blog",
+   "url": "https://techcommunity.microsoft.com/t5/azure-sql-blog/action-required-prepare-database-mail-for-upcoming-exchange/ba-p/4583670",
+   "date": "2026-12-18",
+   "author": "Mladen_Andzic",
+   "team": null,
+   "en": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes",
+   "it": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes",
+   "sumEn": "If you use Database Mail in SQL Server or Azure SQL Managed Instance to send email through Exchange Online, an upcoming change to Exchange Online authentication may break your email delivery unless you act before it reaches your tenant.",
+   "sum": "If you use Database Mail in SQL Server or Azure SQL Managed Instance to send email through Exchange Online, an upcoming change to Exchange Online authentication may break your email delivery unless you act before it reaches your tenant.",
+   "cat": "Data",
+   "service": "SQL Server",
+   "status": null,
+   "translated": false,
+   "read": 2,
    "readEst": true
   },
   {
@@ -2649,24 +2667,6 @@
    "status": null,
    "translated": false,
    "read": 7,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Azure Compute Blog",
-   "url": "https://techcommunity.microsoft.com/t5/azure-compute-blog/azure-infrastructure-for-agentic-ai/ba-p/4574616",
-   "date": "2026-11-19",
-   "author": "DanaCozmei",
-   "team": null,
-   "en": "Azure Infrastructure for Agentic AI",
-   "it": "Azure Infrastructure for Agentic AI",
-   "sumEn": "From AI that answers to AI that acts Enterprises didn’t move to the cloud by adopting a turnkey platform on day one. They started with services they could trust, like virtual machines and storage, and expanded from there as new applications and operating models emerged.",
-   "sum": "From AI that answers to AI that acts Enterprises didn’t move to the cloud by adopting a turnkey platform on day one. They started with services they could trust, like virtual machines and storage, and expanded from there as new applications and operating models emerged.",
-   "cat": "AI",
-   "service": "Azure Container Instances",
-   "status": null,
-   "translated": false,
-   "read": 8,
    "readEst": true
   }
  ]
