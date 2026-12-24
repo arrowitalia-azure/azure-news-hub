@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-24T13:14+01:00",
+ "updated": "2026-12-24T22:53+01:00",
  "items": [
+  {
+   "src": "Microsoft Community Hub",
+   "blog": "Apps on Azure Blog",
+   "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936",
+   "date": "2026-12-24",
+   "author": "Cary_Chai",
+   "team": null,
+   "en": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
+   "it": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
+   "sumEn": "As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough: they also needed the model to process investigation data there.",
+   "sum": "As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough: they also needed the model to process investigation data there.",
+   "cat": "AI",
+   "service": "Azure SRE Agent",
+   "status": null,
+   "translated": false,
+   "read": 3,
+   "readEst": true
+  },
   {
    "src": "Microsoft Community Hub",
    "blog": "Azure Infrastructure Blog",
@@ -2091,24 +2109,6 @@
    "status": "Preview",
    "translated": false,
    "read": 3,
-   "readEst": true
-  },
-  {
-   "src": "Microsoft Community Hub",
-   "blog": "Apps on Azure Blog",
-   "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-brewlet-manage-golden-images-at-platform-speed/ba-p/4576767",
-   "date": "2026-11-25",
-   "author": "Bruno Borges",
-   "team": null,
-   "en": "Introducing Brewlet: Manage Golden Images at Platform Speed",
-   "it": "Introducing Brewlet: Manage Golden Images at Platform Speed",
-   "sumEn": "In October 2026, the PHP project released security updates for critical vulnerabilities that could allow unauthenticated remote code execution.",
-   "sum": "In October 2026, the PHP project released security updates for critical vulnerabilities that could allow unauthenticated remote code execution.",
-   "cat": "Apps",
-   "service": "Microsoft Azure",
-   "status": null,
-   "translated": false,
-   "read": 5,
    "readEst": true
   },
   {
